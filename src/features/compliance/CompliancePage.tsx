@@ -48,7 +48,7 @@ export default function CompliancePage() {
     <div className="space-y-5">
       <PageHeader
         eyebrow={`Wage month · ${monthLabel(filters.wageMonth)}`}
-        title="Statutory Compliance Control Tower"
+        title="Statutory Compliance Assurance"
         subtitle="Employee-level PF and ESI reconciliation. Compliance means expected and reported contributions reconcile per employee with verified evidence — submitted documents alone are not treated as verified compliance."
         actions={<span className="rounded-md border px-2 py-1 text-2xs text-muted-foreground">Parameters: {statutoryConfig.version} (configurable)</span>}
       />
@@ -154,7 +154,7 @@ export default function CompliancePage() {
             <BlockSkeleton rows={8} />
           )}
         </Section>
-        <Section title="Compliance by region" description="Click a region to filter the control tower">
+        <Section title="Compliance by region" description="Click a region to filter the dashboard">
           {regions.data ? (
             <table className="w-full text-sm">
               <caption className="sr-only">PF and ESI compliance by region</caption>

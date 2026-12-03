@@ -1,4 +1,6 @@
-# UP Power — Outsourced Workforce, Attendance & Statutory Compliance Digital Control Tower
+# PRAMAN — UP Power Workforce Compliance Assurance System
+
+*Praman* (प्रमाण) means "proof": no vendor invoice is paid without employee-level proof of attendance, wages, PF, ESI and salary compliance.
 
 Interactive enterprise prototype (React + TypeScript) covering ~60,000 outsourced personnel across
 vendors, contracts, regions, circles, divisions and locations — with drill-down traceability from

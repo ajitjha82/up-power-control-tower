@@ -48,7 +48,7 @@ export default function OverviewPage() {
     <div className="space-y-5">
       <PageHeader
         eyebrow={`Wage month · ${monthLabel(filters.wageMonth)}`}
-        title="Outsourced Workforce Control Tower"
+        title="Workforce Compliance Overview"
         subtitle="Real-time visibility into workforce, attendance, statutory compliance, salary and vendor billing"
         actions={
           <>
@@ -190,7 +190,7 @@ export default function OverviewPage() {
           )}
         </Section>
 
-        <Section className="xl:col-span-2" title="Organisational drilldown" description="Click a row to filter the entire control tower to that unit" actions={<OrgBreadcrumb />}>
+        <Section className="xl:col-span-2" title="Organisational drilldown" description="Click a row to filter the entire dashboard to that unit" actions={<OrgBreadcrumb />}>
           {org.isPending ? <BlockSkeleton rows={5} /> : org.isError ? <ErrorState error={org.error} onRetry={() => org.refetch()} /> : <OrgTable rows={org.data} level={level} />}
         </Section>
       </div>

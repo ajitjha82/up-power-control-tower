@@ -32,10 +32,10 @@ export interface NavItem {
 }
 
 export const NAV: NavItem[] = [
-  { path: '/', label: 'Overview', icon: Gauge, group: 'main', description: 'Executive control tower' },
+  { path: '/', label: 'Overview', icon: Gauge, group: 'main', description: 'Executive dashboard' },
   { path: '/workforce', label: 'Workforce', icon: Users, group: 'main', description: 'Sanctioned vs deployed vs present' },
   { path: '/attendance', label: 'Attendance', icon: CalendarCheck, group: 'main', description: 'Attendance & exceptions' },
-  { path: '/compliance', label: 'Compliance', icon: ShieldCheck, group: 'main', description: 'Statutory compliance control tower' },
+  { path: '/compliance', label: 'Compliance', icon: ShieldCheck, group: 'main', description: 'Statutory compliance assurance' },
   { path: '/pf', label: 'PF Compliance', icon: Landmark, group: 'main', description: 'Employee-level PF reconciliation' },
   { path: '/esi', label: 'ESI Compliance', icon: HeartPulse, group: 'main', description: 'Employee-level ESI reconciliation' },
   { path: '/salary', label: 'Salary Monitoring', icon: Wallet, group: 'main', description: 'Salary payment assurance' },

@@ -1,5 +1,5 @@
 /**
- * Core domain types for the Outsourced Workforce Control Tower.
+ * Core domain types for PRAMAN, the UP Power Workforce Compliance Assurance System.
  * All data in this prototype is fictional and generated deterministically.
  */
 

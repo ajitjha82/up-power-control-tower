@@ -190,7 +190,7 @@ export default function MastersPage() {
 
   return (
     <div className="space-y-5">
-      <PageHeader title="Masters" subtitle="Reference data used across the control tower: organisation hierarchy, vendors, contracts, categories and wage rates." />
+      <PageHeader title="Masters" subtitle="Reference data used across PRAMAN: organisation hierarchy, vendors, contracts, categories and wage rates." />
       <Section title="Master data" description="Read-only in this prototype. In production, master changes go through maker-checker approval and are audit-logged." bodyClassName="p-0">
         {q.isError ? (
           <ErrorState error={q.error} onRetry={() => q.refetch()} />
